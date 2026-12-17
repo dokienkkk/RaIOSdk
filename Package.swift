@@ -10,14 +10,14 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/RogoSolutions/IotCoreIOS-Binary.git",
-            from: "0.0.41"
+            from: "0.0.51"
         )
     ],
     targets: [
         .binaryTarget(
             name: "RaIOSdkBinary",
-            url: "https://github.com/dokienkkk/RaIOSdk/releases/download/0.0.37/RaIOSdk-0.0.37.xcframework.zip",
-            checksum: "a44090d128244449665e8b864351ef94f367e96d1577778804e519a0acb72c1c"
+            url: "https://github.com/dokienkkk/RaIOSdk/releases/download/0.0.38/RaIOSdk-0.0.38.xcframework.zip",
+            checksum: "2a1fee29bd1dde93acfe7705d7091a7597f4ab4f00ef0c55af3186b5e5b011ba"
         ),
         .target(
             name: "RaIOSdkWrapper",
