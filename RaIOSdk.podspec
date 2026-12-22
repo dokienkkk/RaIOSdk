@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'RaIOSdk'
-  s.version          = '0.0.39'
+  s.version          = '0.0.40'
   s.summary          = 'RaIOSdk - iOS IoT Integration SDK'
   s.description      = <<-DESC
     RaIOSdk provides authentication and IoT device control.
