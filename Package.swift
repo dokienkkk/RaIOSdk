@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "RaIOSdkBinary",
-            url: "https://github.com/dokienkkk/RaIOSdk/releases/download/0.0.40/RaIOSdk-0.0.40.xcframework.zip",
-            checksum: "ad36bd7c60a2cf2b4e0e9d40594c6fc6c1bf4449966913dbcae8431d65989bcb"
+            url: "https://github.com/dokienkkk/RaIOSdk/releases/download/0.0.41/RaIOSdk-0.0.41.xcframework.zip",
+            checksum: "743024527052457d4e8bdaa728a05a533af5c4fc2b756f2d96c937b505c642b5"
         ),
         .target(
             name: "RaIOSdkWrapper",
